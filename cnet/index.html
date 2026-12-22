@@ -1,0 +1,249 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex">
+<title>Flicks on CNET: placements concept by Flam</title>
+<style>:root{--bg:#fbfaf7;--bar:#fff;--panel:#fff;--ink:#14161c;--mut:#646b78;--line:#e4e2dc;--chip:#f0eee8;--ph:#e4e2dc;--acc:#1f3bff;--accink:#fff;--acc2:#1f3bff;--good:#0a8a4a;--r:6px;--body:Georgia,'Times New Roman',serif;--fk-accent:#1f3bff;--fk-font:Inter,system-ui,-apple-system,'Segoe UI',Roboto,sans-serif}
+.topbill{padding:16px 0 0}
+.lead2{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:28px;margin-top:26px}
+.lead2 .big .im{aspect-ratio:16/9;border-radius:var(--r)}
+.lead2 .big h1{font:800 34px/1.15 var(--fk-font);letter-spacing:-.01em;margin:14px 0 8px}
+.lead2 .big p{font:400 16px/1.5 var(--fk-font);color:var(--mut);margin:0}
+.lead2 .side .row:first-child{padding-top:0}.lead2 .side .row .im{width:120px;flex-basis:120px}.lead2 .side .row h3{font-size:16px;margin:4px 0}.lead2 .side .row p{display:none}
+.best{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+.two{display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:28px;align-items:start}
+@media (max-width:980px){.lead2,.two{grid-template-columns:1fr}.two .mrec{justify-self:center}.best{grid-template-columns:1fr 1fr}.lead2 .big h1{font-size:25px}}
+
+*{box-sizing:border-box}
+html,body{margin:0;height:100%;background:var(--bg);color:var(--ink);font-family:var(--fk-font);-webkit-font-smoothing:antialiased}
+#frame{position:fixed;inset:0;overflow:hidden;--fk-nav:0px}
+#app{position:absolute;inset:0;overflow-y:auto;overflow-x:hidden}
+a{color:inherit;text-decoration:none}button{font-family:inherit;cursor:pointer}
+.top{position:sticky;top:0;z-index:50;background:var(--bar);border-bottom:1px solid var(--line)}
+.bar{max-width:1240px;margin:0 auto;height:58px;display:flex;align-items:center;gap:22px;padding:0 20px}
+.mark{display:flex;align-items:center;gap:10px;font:800 17px/1 var(--fk-font);letter-spacing:-.01em;white-space:nowrap}
+.mark i{display:grid;place-items:center;width:30px;height:30px;border-radius:9px;background:var(--acc);color:var(--accink);font:900 15px/1 var(--fk-font);font-style:normal}
+.mark small{font:600 10px/1 var(--fk-font);letter-spacing:.08em;text-transform:uppercase;color:var(--mut);border:1px solid var(--line);padding:4px 6px;border-radius:5px}
+.nav{display:flex;gap:20px;font:600 14px/1 var(--fk-font);white-space:nowrap;overflow:hidden}
+.nav a{opacity:.8}.nav a.on{opacity:1;color:var(--acc2)}
+.sp{flex:1}
+.ic{width:34px;height:34px;border-radius:50%;display:grid;place-items:center;border:0;background:var(--chip);color:var(--ink)}
+.sign{height:34px;padding:0 14px;border-radius:17px;border:0;background:var(--ink);color:var(--bg);font:700 13px var(--fk-font)}
+.sub{max-width:1240px;margin:0 auto;padding:0 20px;height:38px;display:flex;gap:18px;align-items:center;font:500 13px var(--fk-font);color:var(--mut);white-space:nowrap;overflow:hidden}
+.sub b{color:var(--ink)}
+.adl{font:600 10px/1 var(--fk-font);letter-spacing:.08em;text-transform:uppercase;color:var(--mut);text-align:center;margin:0 0 6px}
+.page{max-width:1240px;margin:0 auto;padding:0 20px}
+.im{background:var(--ph) center/cover}
+.grid{display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:36px;margin-top:28px}
+.rail{display:flex;flex-direction:column;gap:28px}
+.sticky{position:sticky;top:112px}
+h2.sec{font:800 22px/1.2 var(--fk-font);margin:0 0 16px;padding-top:12px;border-top:3px solid var(--ink);display:flex;align-items:center;gap:10px}
+.cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.card .im{aspect-ratio:16/9;border-radius:var(--r)}
+.card h3{font:700 16px/1.3 var(--fk-font);margin:10px 0 6px}
+.card p,.meta{font:500 12px/1.4 var(--fk-font);color:var(--mut);margin:0}
+.kick{font:700 11px/1 var(--fk-font);letter-spacing:.07em;text-transform:uppercase;color:var(--acc2)}
+.row{display:flex;gap:16px;padding:16px 0;border-bottom:1px solid var(--line)}
+.row .im{width:220px;aspect-ratio:16/9;flex:0 0 220px;border-radius:var(--r)}
+.row h3{font:700 19px/1.25 var(--fk-font);margin:6px 0 6px}
+.row p{font:400 14px/1.5 var(--fk-font);color:var(--mut);margin:0 0 8px}
+.spon{border:1px solid var(--line);border-radius:var(--r);background:var(--panel);padding:14px;margin:18px 0;display:grid;grid-template-columns:300px minmax(0,1fr);gap:18px;align-items:center}
+.spon .flick{width:300px;height:300px;border-radius:calc(var(--r) - 2px)}
+.spon h3{font:800 22px/1.2 var(--fk-font);margin:8px 0}
+.spon p{font:400 14px/1.5 var(--fk-font);color:var(--mut);margin:0}
+.mrec .flick{width:300px;height:300px}
+.half .flick{width:300px;height:600px}
+.tall .flick{width:300px;height:533px}
+.list h5{margin:0 0 6px;font:800 16px var(--fk-font);border-top:3px solid var(--ink);padding-top:10px}
+.tr{display:flex;gap:10px;padding:10px 0;border-bottom:1px solid var(--line);font:600 13px/1.35 var(--fk-font)}
+.tr .im{width:84px;height:56px;flex:0 0 84px;border-radius:4px}
+.tr b{font:800 20px/1 var(--fk-font);color:var(--mut);width:20px}
+.band{margin:34px 0;padding:18px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.billbox{max-width:970px;margin:0 auto;height:250px;display:flex;overflow:hidden;border-radius:var(--r);background:#000;color:#fff}
+.billbox .flick{width:250px;height:250px;flex:0 0 250px}
+.billtxt{flex:1;display:flex;flex-direction:column;justify-content:center;padding:0 38px;background:radial-gradient(120% 140% at 0% 50%,#2a2a30,#000 70%)}
+.billtxt b{font:800 34px/1.05 var(--fk-font);letter-spacing:-.01em}
+.billtxt span{font:500 14px/1.4 var(--fk-font);color:#c9c9cf;margin-top:10px}
+.art{max-width:720px}
+.art h1{font:800 36px/1.14 var(--fk-font);letter-spacing:-.01em;margin:10px 0 12px}
+.art .dek{font:400 18px/1.5 var(--fk-font);color:var(--mut);margin:0 0 16px}
+.by{display:flex;align-items:center;gap:10px;font:500 13px var(--fk-font);color:var(--mut);padding-bottom:14px;border-bottom:1px solid var(--line)}
+.by .av{width:34px;height:34px;border-radius:50%}
+.by b{color:var(--ink)}
+.art .lead{aspect-ratio:16/9;border-radius:var(--r);margin:18px 0}
+.art p.t{font:400 18px/1.7 var(--body);margin:0 0 20px}
+.inart{margin:10px auto 28px;max-width:480px}
+.inart .flick{width:100%;aspect-ratio:1}
+.deal{border:1px solid var(--line);border-radius:var(--r);overflow:hidden;background:var(--panel)}
+.deal .flick{width:100%;aspect-ratio:1}
+.deal .im{aspect-ratio:1}
+.deal div.d{padding:10px 12px 12px;font:600 13px/1.35 var(--fk-font)}
+.deal em{display:block;font-style:normal;color:var(--good);font-weight:800;margin-top:4px}
+.deals{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+.foot{border-top:1px solid var(--line);margin-top:50px;padding:22px 20px 90px;text-align:center;font:500 12px/1.5 var(--fk-font);color:var(--mut)}
+.concept{position:fixed;right:10px;bottom:10px;z-index:90;font:600 10px var(--fk-font);color:#fff;background:rgba(0,0,0,.6);padding:4px 8px;border-radius:10px;pointer-events:none}
+@media (max-width:1100px){.nav a:nth-child(n+6){display:none}}
+@media (max-width:980px){
+ .nav,.sub .x,.sign{display:none}
+ .page{padding:0 14px}
+ .grid{grid-template-columns:1fr;gap:26px}
+ .rail{align-items:center}.rail .list{width:100%}
+ .sticky{position:static}
+ .cards{grid-template-columns:1fr 1fr;gap:14px}
+ .row .im{width:120px;flex-basis:120px}.row h3{font-size:16px}.row p{display:none}
+ .spon{grid-template-columns:1fr}.spon .flick{width:100%;height:auto;aspect-ratio:1}
+ .billbox{flex-direction:column;height:auto}.billbox .flick{width:100%;height:auto;aspect-ratio:1;flex:none}
+ .billtxt{padding:16px}.billtxt b{font-size:24px}
+ .art h1{font-size:27px}.art p.t{font-size:17px}
+ .deals{grid-template-columns:1fr 1fr}
+ .mrec .flick,.half .flick,.tall .flick{width:min(300px,86vw)}
+ .mrec .flick{height:min(300px,86vw)}.half .flick{height:calc(min(300px,86vw)*2)}.tall .flick{height:calc(min(300px,86vw)*1.7778)}
+}
+</style>
+</head>
+<body>
+<div id="frame"><div id="app">
+<header class="top"><div class="bar"><a class="mark" href="#"><i>F</i>Flicks on CNET<small>Concept</small></a><nav class="nav"><a class="on" href="#">Tech</a><a href="#">Money</a><a href="#">Home</a><a href="#">Wellness</a><a href="#">Energy</a><a href="#">Deals</a><a href="#">Reviews</a><a href="#">Best lists</a></nav><div class="sp"></div><button class="ic" aria-label="Search"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg></button><button class="sign">Sign in</button></div><div class="sub"><b>Popular</b><span>Best phones</span><span>Holiday tech deals</span><span class="x">Best laptops</span><span class="x">Credit card picks</span><span class="x">Mattress guide</span></div></header><div class="page"><section class="topbill" data-flow="bill"><p class="adl">Advertisement</p><div class="billbox"><div class="billtxt"><b>Bose</b><span>Tap a color inside the Flick to switch it.</span></div><div class="flick" data-slot="bill-bose" data-brand="bose"></div></div></section><section class="lead2"><a class="big" href="#"><div class="im" style="background-image:url(https://images.unsplash.com/photo-1446776811953-b23d57bd21aa?w=1200&q=70&auto=format&fit=crop)"></div><span class="kick" style="display:block;margin-top:14px">Tech</span><h1>The gadgets that actually changed how we work this year</h1><p>Our editors pick the phones, laptops and wearables that earned a permanent spot on their desks.</p></a><div class="side"><a class="row" href="#"><div class="im" style="background-image:url(https://images.unsplash.com/photo-1587829741301-dc798b83add3?w=600&q=70&auto=format&fit=crop)"></div><div><span class="kick">Computing</span><h3>The laptop features worth paying extra for</h3><p></p><span class="meta">5 min read</span></div></a><a class="row" href="#"><div class="im" style="background-image:url(https://images.unsplash.com/photo-1449824913935-59a10b8d2000?w=600&q=70&auto=format&fit=crop)"></div><div><span class="kick">Home</span><h3>Smart home upgrades you can install in an afternoon</h3><p></p><span class="meta">4 min read</span></div></a><a class="row" href="#"><div class="im" style="background-image:url(https://images.unsplash.com/photo-1517836357463-d25dfeac3438?w=600&q=70&auto=format&fit=crop)"></div><div><span class="kick">Wellness</span><h3>What your fitness tracker can and cannot tell you</h3><p></p><span class="meta">6 min read</span></div></a><a class="row" href="#"><div class="im" style="background-image:url(https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?w=600&q=70&auto=format&fit=crop)"></div><div><span class="kick">Energy</span><h3>How to cut your winter power bill</h3><p></p><span class="meta">3 min read</span></div></a></div></section><div class="grid"><main><h2 class="sec">Latest</h2><a class="row" href="#"><div class="im" style="background-image:url(https://images.unsplash.com/photo-1484704849700-f032a568e944?w=600&q=70&auto=format&fit=crop)"></div><div><span class="kick">Audio</span><h3>Noise-canceling headphones: what matters and what is marketing</h3><p>We break down the specs that change what you hear on a flight or a train.</p><span class="meta">Nina Ortega · 1h ago</span></div></a><a class="row" href="#"><div class="im" style="background-image:url(https://images.unsplash.com/photo-1527814050087-3793815479db?w=600&q=70&auto=format&fit=crop)"></div><div><span class="kick">Computing</span><h3>The desk setup upgrades our editors swear by</h3><p>Small changes that make eight hours at a screen easier.</p><span class="meta">Sam Keller · 3h ago</span></div></a><div class="spon" data-flow="feed"><div class="flick" data-slot="feed-amazon" data-brand="amazon"></div><div><span class="kick">Sponsored · Amazon</span><h3>Three carts, one Flick</h3><p>Tap a variant inside the Flick to change what is in the box.</p></div></div><a class="row" href="#"><div class="im" style="background-image:url(https://images.unsplash.com/photo-1606144042614-b2417e99c4e3?w=600&q=70&auto=format&fit=crop)"></div><div><span class="kick">Gaming</span><h3>Which console should you buy this holiday?</h3><p>Price, library and who else in the house will use it.</p><span class="meta">Leo Brandt · 5h ago</span></div></a><h2 class="sec" style="margin-top:32px">Best lists</h2><div class="best"><div class="deal" data-flow="best"><div class="flick" data-slot="best-bestbuy" data-brand="bestbuy"></div><div class="d"><span class="meta">Sponsored · Best Buy</span><br>Holiday tech, picked your way</div></div><div class="deal"><div class="im" style="background-image:url(https://images.unsplash.com/photo-1618366712010-f4ae9c647dcb?w=400&q=70&auto=format&fit=crop)"></div><div class="d">Best wireless headphones<em>Updated this week</em></div></div><div class="deal"><div class="im" style="background-image:url(https://images.unsplash.com/photo-1587829741301-dc798b83add3?w=400&q=70&auto=format&fit=crop)"></div><div class="d">Best keyboards for work<em>Updated this week</em></div></div><div class="deal"><div class="im" style="background-image:url(https://images.unsplash.com/photo-1612444530582-fc66183b16f7?w=400&q=70&auto=format&fit=crop)"></div><div class="d">Best gaming headsets<em>Updated this month</em></div></div></div><section class="band" data-flow="bill2"><p class="adl">Advertisement</p><div class="billbox"><div class="billtxt"><b>AT&T</b><span>Stadium, mountains or cabin: tap to switch.</span></div><div class="flick" data-slot="bill2-att" data-brand="att"></div></div></section><h2 class="sec">Featured guide</h2><article class="art"><span class="kick">Home · Buying guide</span><h1>How to choose a hair dryer that will not wreck your hair</h1><p class="dek">Heat, airflow and attachments explained, plus the questions to ask before you spend.</p><div class="by"><div class="im av" style="background-image:url(https://images.unsplash.com/photo-1529156069898-49953e39b3ac?w=80&q=70&auto=format&fit=crop)"></div><div><b>Nina Ortega</b><br>Updated Dec 22, 2026</div></div><div class="im lead" style="background-image:url(https://images.unsplash.com/photo-1493225457124-a3eb161ffa5f?w=1200&q=70&auto=format&fit=crop)"></div><p class="t">Most people buy a hair dryer once every several years, which means most of us are choosing with out-of-date assumptions. Wattage tells you less than it used to, and airflow design tells you more.</p><p class="t">We spent a month with 14 dryers and stylers, timing how long each took on three hair types and measuring surface temperature at a fixed distance.</p><div class="inart" data-flow="inart"><p class="adl">Advertisement</p><div class="flick" data-slot="inart-dyson" data-brand="dyson"></div></div><p class="t">If you style every day, weight and noise matter more than top speed. If you style twice a week, attachments and heat control are where the money should go.</p></article><h2 class="sec" style="margin-top:36px">Wellness</h2><div class="two" data-flow="well"><div><a class="row" href="#"><div class="im" style="background-image:url(https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=600&q=70&auto=format&fit=crop)"></div><div><span class="kick">Sleep</span><h3>The bedroom temperature that helps you fall asleep faster</h3><p>What sleep researchers say about cooling down at night.</p><span class="meta">4 min read</span></div></a><a class="row" href="#"><div class="im" style="background-image:url(https://images.unsplash.com/photo-1517836357463-d25dfeac3438?w=600&q=70&auto=format&fit=crop)"></div><div><span class="kick">Fitness</span><h3>A beginner strength plan you can do at home</h3><p>Three sessions a week, no equipment needed to start.</p><span class="meta">6 min read</span></div></a></div><div class="mrec"><p class="adl">Advertisement</p><div class="flick" data-slot="well-eight" data-brand="eight"></div></div></div><h2 class="sec" style="margin-top:36px">Money</h2><div class="two" data-flow="money"><div><a class="row" href="#"><div class="im" style="background-image:url(https://images.unsplash.com/photo-1449824913935-59a10b8d2000?w=600&q=70&auto=format&fit=crop)"></div><div><span class="kick">Credit cards</span><h3>How to pick a rewards card that fits how you spend</h3><p>Start with your three biggest monthly categories.</p><span class="meta">5 min read</span></div></a><a class="row" href="#"><div class="im" style="background-image:url(https://images.unsplash.com/photo-1517649763962-0c623066013b?w=600&q=70&auto=format&fit=crop)"></div><div><span class="kick">Saving</span><h3>Simple ways to automate your savings</h3><p>Set it up once and let the transfers do the work.</p><span class="meta">3 min read</span></div></a></div><div class="mrec"><p class="adl">Advertisement</p><div class="flick" data-slot="money-bofa" data-brand="bofa"></div></div></div></main><aside class="rail"><div class="mrec" data-flow="mrec"><p class="adl">Advertisement</p><div class="flick" data-slot="mrec-mastercard" data-brand="mastercard"></div></div><div class="list"><h5>Most popular</h5><div class="tr"><b>1</b><div class="im" style="background-image:url(https://images.unsplash.com/photo-1446776811953-b23d57bd21aa?w=200&q=70&auto=format&fit=crop)"></div><span>The gadgets that changed how we work</span></div><div class="tr"><b>2</b><div class="im" style="background-image:url(https://images.unsplash.com/photo-1484704849700-f032a568e944?w=200&q=70&auto=format&fit=crop)"></div><span>Noise canceling, explained</span></div><div class="tr"><b>3</b><div class="im" style="background-image:url(https://images.unsplash.com/photo-1606144042614-b2417e99c4e3?w=200&q=70&auto=format&fit=crop)"></div><span>Which console to buy this holiday</span></div><div class="tr"><b>4</b><div class="im" style="background-image:url(https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?w=200&q=70&auto=format&fit=crop)"></div><span>Cut your winter power bill</span></div></div><div class="tall" data-flow="half"><p class="adl">Advertisement</p><div class="flick" data-slot="half-acer" data-brand="acer"></div></div><div class="list"><h5>Deals of the day</h5><div class="tr"><b>1</b><div class="im" style="background-image:url(https://images.unsplash.com/photo-1527814050087-3793815479db?w=200&q=70&auto=format&fit=crop)"></div><span>Wireless mouse, 35% off</span></div><div class="tr"><b>2</b><div class="im" style="background-image:url(https://images.unsplash.com/photo-1587829741301-dc798b83add3?w=200&q=70&auto=format&fit=crop)"></div><span>Mechanical keyboard, $40 off</span></div><div class="tr"><b>3</b><div class="im" style="background-image:url(https://images.unsplash.com/photo-1618366712010-f4ae9c647dcb?w=200&q=70&auto=format&fit=crop)"></div><span>Over-ear headphones, $60 off</span></div></div><div class="mrec sticky" data-flow="mrec2"><p class="adl">Advertisement</p><div class="flick" data-slot="mrec2-gopro" data-brand="gopro"></div></div></aside></div></div>
+<footer class="foot">Concept by Flam for partner conversations. Not affiliated with or endorsed by CNET, Ziff Davis or the advertisers shown.<br>Advertisers: Bose, Mastercard, Amazon, Dyson, Best Buy, AT&T, Eight Sleep, Bank of America, GoPro, Acer. All articles, authors, scores and deals are invented. Photos via Unsplash.</footer>
+</div>
+<div class="concept">Concept by Flam</div>
+</div>
+<script>
+/* Flicks Demo Kit v1.1. Copy verbatim into every demo. Platform code lives outside this block. */
+(function(){
+const Q=new URLSearchParams(location.search),UA=navigator.userAgent;
+const OS=Q.get('os')||(/Android/i.test(UA)?'android':'ios'),STUB=Q.get('flicks')==='stub';
+document.documentElement.dataset.os=OS;
+const HEAD='<!doctype html>\n<meta charset=utf-8>\n<meta name=ad.orientation content=portrait,landscape>\n<script>var ExitApi=window.ExitApi||{exit:function(){}},clickTag="${CLICK_URL_UNESC}";<\/script>\n';
+const EXTRA={
+dv360:'<script>window.AD_CONFIG=window.AD_CONFIG||{};window.AD_CONFIG.dsp="dv360_studio";window.AD_CONFIG.publisherInfo={"publisher_id":"${PUBLISHER_ID}","adsxt_publisher_id":"${ADSXT_PUBLISHER_ID}","universal_site_id":"${UNIVERSAL_SITE_ID}","source_url":"${SOURCE_URL}","source_url_enc":"${SOURCE_URL_ENC}","adsxt_ad_system_domain":"${ADSXT_AD_SYSTEM_DOMAIN}"};window.AD_CONFIG.clickTracker={"mode":"exit","template":""};<\/script>\n',
+house:'<script>window.AD_CONFIG=window.AD_CONFIG||{};window.AD_CONFIG.dsp="house";window.AD_CONFIG.clickTracker={"mode":"exit","template":""};<\/script>\n',
+fonts:String.raw`<script>(function(){var seen={},head=document.head||document.documentElement,until=Date.now()+3e4;function add(css){if(seen[css])return;seen[css]=1;var s=document.createElement("style");s.setAttribute("data-vertex-fonts","");s.textContent=css;head.appendChild(s)}function scan(){try{var ps=document.getElementsByTagName("vertex-player");for(var i=0;i<ps.length;i++){var r=ps[i].shadowRoot;if(!r)continue;var n=r.querySelectorAll("style,link[rel=stylesheet]");for(var j=0;j<n.length;j++){var el=n[j];if(el.tagName==="LINK"){if(/fonts\.googleapis\.com/.test(el.href)&&!seen[el.href]){seen[el.href]=1;var l=document.createElement("link");l.rel="stylesheet";l.href=el.href;head.appendChild(l)}continue}var m=(el.textContent||"").match(/@font-face\s*\{[^}]*\}/g);if(m)add(m.join(""))}}}catch(e){}if(Date.now()<until)setTimeout(scan,250)}scan()})();<\/script>`+'\n'};
+const SIZE={tall:[360,640],wide:[560,420],square:[540,540]};
+/* Runs inside each Flick's iframe, before the tag. Reports ready, errors, variant switches and click-outs to the page. */
+function bridge(S,hideCta){
+  var av=function(s){return /av01|av1/i.test(String(s||''))};
+  try{if(window.VideoDecoder&&VideoDecoder.isConfigSupported){var o=VideoDecoder.isConfigSupported.bind(VideoDecoder);VideoDecoder.isConfigSupported=function(q){return q&&av(q.codec)?Promise.resolve({supported:false,config:q}):o(q)}}}catch(e){}
+  try{var mc=navigator.mediaCapabilities;if(mc&&mc.decodingInfo){var od=mc.decodingInfo.bind(mc);mc.decodingInfo=function(q){return q&&q.video&&av(q.video.contentType)?Promise.resolve({supported:false,smooth:false,powerEfficient:false}):od(q)}}}catch(e){}
+  function t(m){m.flam=1;m.slot=S;try{parent.postMessage(m,'*')}catch(e){}}
+  window.__vxOpen=function(u){t({type:'cta',url:u||''});return true};
+  window.ExitApi={exit:function(n,u){t({type:'cta',url:u||''})}};
+  window.open=function(u){t({type:'cta',url:String(u||'')});return null};
+  document.addEventListener('click',function(e){var a=e.target&&e.target.closest&&e.target.closest('a[target=_blank]');if(a){e.preventDefault();t({type:'cta',url:a.href})}},true);
+  function root(){var v=document.querySelector('vertex-player');return v&&v.shadowRoot}
+  /* Variant buttons and CTAs can render after the player says it is ready, and the shadow root can attach late,
+     so the CTA rule and the variant count are re-checked for a while instead of once. */
+  function count(){var r=root();return r?r.querySelectorAll('button[data-vertex-diff]').length:0}
+  function hideCtas(){var v=document.querySelector('vertex-player'),r=v&&v.shadowRoot;if(!hideCta||!r||r.querySelector('style[data-fk]'))return;var s=document.createElement('style');s.setAttribute('data-fk','');s.textContent='[data-vertex-trigger]:not([data-vertex-diff]){visibility:hidden!important;opacity:0!important;pointer-events:none!important}';r.appendChild(s)}
+  var until=Date.now()+60000,last=-1;(function watch(){hideCtas();var n=count();if(n!==last&&n>0){last=n;t({type:'variants',n:n})}if(Date.now()<until)setTimeout(watch,250)})();
+  function hook(v){
+    if(v.__flam)return;v.__flam=1;
+    v.addEventListener('vertex-ready',function(){hideCtas();t({type:'ready',variants:count()})});
+    v.addEventListener('vertex-error',function(e){var d=e.detail||{};if(d.recovered||d.severity==='warning'||/WebGPU/.test(d.message||''))return;t({type:'error',msg:String(d.message||d.code||'render error')})});
+    v.addEventListener('vertex-cta',function(e){t({type:'cta',url:(e.detail||{}).url||''})});
+    v.addEventListener('vertex-diff-change',function(e){t({type:'switch',diff:+((e.detail||{}).diff)||0})});
+  }
+  window.addEventListener('message',function(e){var d=e.data,r=root();if(!d||!d.flamCmd||!r)return;
+    if(d.flamCmd==='diff'){var b=r.querySelector('button[data-vertex-diff="'+(+d.i)+'"]');if(b)b.click();else t({type:'novariant',i:+d.i})}
+    if(d.flamCmd==='cta'){var els=r.querySelectorAll('[data-vertex-trigger]:not([data-vertex-diff])');for(var i=0;i<els.length;i++){if(getComputedStyle(els[i]).display!=='none'){els[i].click();return}}t({type:'nocta'})}});
+  new MutationObserver(function(){var v=document.querySelector('vertex-player');if(v)hook(v)}).observe(document.documentElement,{childList:true,subtree:true});
+  window.addEventListener('error',function(e){var s=e.target;if(s&&s.tagName==='SCRIPT')t({type:'error',msg:'Could not load '+s.src})},true);
+}
+const K={version:'1.1',os:OS,stub:STUB,log:[],slots:{},flows:[],maxLive:2,readyMs:12000};
+const tagOf=b=>b.tag||HEAD+(b.extra?b.extra.split('+').map(e=>EXTRA[e]).join(''):'')+'<script src='+b.src+'><\/script>';
+const doc=(id,b,hide)=>'<!doctype html><meta charset=utf-8><style>html,body{margin:0;height:100%;background:'+(b.bg||'#111')+';overflow:hidden}</style><script>('+bridge+')('+JSON.stringify(id)+','+!!hide+')<\/script>'+tagOf(b).replace(/^<!doctype html>/i,'');
+const live=()=>Object.values(K.slots).filter(s=>s.mounted).length;
+function note(slot,type,extra){K.log.push(Object.assign({slot,type,t:Math.round(performance.now())},extra||{}))}
+function fail(host,s,msg){s.error=msg;host.classList.add('fk-bad');if(!host.querySelector('.fk-warn'))host.insertAdjacentHTML('beforeend','<span class="fk-warn">Flick did not load</span>');note(s.id,'error',{msg});console.error('[flicks-kit] '+s.id+': '+msg)}
+function mount(host){
+  const id=host.dataset.slot,b=K.cfg.brands[host.dataset.brand];let s=K.slots[id]||(K.slots[id]={id,brand:host.dataset.brand,variant:0});
+  if(s.mounted)return;if(!b){fail(host,s,'unknown brand "'+host.dataset.brand+'"');return}
+  if(live()>=K.maxLive){s.waiting=true;return}
+  s.waiting=false;s.mounted=true;s.ready=false;s.error=null;host.classList.remove('fk-bad');host.querySelector('.fk-warn')?.remove();
+  const [bw,bh]=b.size||SIZE[b.ar||'square'],cover=host.dataset.fit==='cover';
+  if(STUB){host.insertAdjacentHTML('afterbegin','<div class="fk-stub">'+b.name+'<small>Flick stand-in, test mode</small></div>');s.ready=true;host.classList.add('rdy');note(id,'ready',{stub:true});return}
+  const f=document.createElement('iframe');f.title=b.name+' Flick';f.setAttribute('allow','autoplay; fullscreen');f.setAttribute('scrolling','no');
+  f.width=bw;f.height=bh;f.style.cssText='width:'+bw+'px;height:'+bh+'px';f.srcdoc=doc(id,b,host.dataset.cta==='native');
+  const fit=()=>{const w=host.clientWidth,h=host.clientHeight;if(!w||!h)return;const sc=cover?Math.max(w/bw,h/bh):Math.min(w/bw,h/bh);f.style.transform='translate('+(w-bw*sc)/2+'px,'+(h-bh*sc)/2+'px) scale('+sc+')'};
+  fit();s.ro=new ResizeObserver(fit);s.ro.observe(host);host.prepend(f);
+  s.timer=setTimeout(()=>{if(s.mounted&&!s.ready&&!s.error)fail(host,s,'no ready signal after '+K.readyMs+'ms from '+(b.src||'tag'))},K.readyMs);
+}
+function unmount(host){
+  const s=K.slots[host.dataset.slot];if(!s)return;s.waiting=false;if(!s.mounted)return;
+  clearTimeout(s.timer);s.ro&&s.ro.disconnect();s.mounted=false;s.ready=false;s.variant=0;host.classList.remove('rdy');
+  host.querySelectorAll('iframe,.fk-stub,.fk-warn').forEach(n=>n.remove());
+  document.querySelectorAll('.flick[data-slot]').forEach(h=>{const w=K.slots[h.dataset.slot];if(w&&w.waiting)mount(h)});
+}
+const io=new IntersectionObserver(es=>es.forEach(e=>e.isIntersecting?mount(e.target):unmount(e.target)),{rootMargin:'120px 0px'});
+K.scan=()=>document.querySelectorAll('.flick[data-slot]').forEach(h=>{if(!h.__fk){h.__fk=1;io.observe(h)}});
+const hostOf=id=>document.querySelector('.flick[data-slot="'+id+'"]');
+const send=(id,m)=>{const f=hostOf(id)?.querySelector('iframe');if(f)f.contentWindow.postMessage(m,'*')};
+K.switchVariant=(id,i)=>send(id,{flamCmd:'diff',i});
+K.pressCta=id=>send(id,{flamCmd:'cta'});
+window.addEventListener('message',e=>{
+  const m=e.data;if(!m||m.flam!==1)return;const s=K.slots[m.slot],host=hostOf(m.slot);
+  if(!s||!host||e.source!==host.querySelector('iframe')?.contentWindow)return;
+  if(m.type==='variants'){s.variants=Math.max(s.variants||0,m.n);note(m.slot,'variants',{n:m.n})}
+  else if(m.type==='ready'){s.ready=true;s.variants=Math.max(s.variants||0,m.variants||0);clearTimeout(s.timer);host.classList.add('rdy');note(m.slot,'ready',{variants:m.variants})}
+  else if(m.type==='error'){clearTimeout(s.timer);fail(host,s,m.msg)}
+  else if(m.type==='switch'){s.variant=m.diff;note(m.slot,'switch',{diff:m.diff});host.dispatchEvent(new CustomEvent('flick:switch',{detail:m.diff,bubbles:true}))}
+  else if(m.type==='cta'){note(m.slot,'cta',{url:m.url});K.cfg.onCta?K.cfg.onCta(m.slot,m.url,s.variant):window.open(m.url,'_blank','noopener')}
+  else note(m.slot,m.type);
+});
+K.go=id=>{
+  const fl=K.flows.find(f=>f.id===id);if(!fl)return;fl.go();K.redock&&K.redock();
+  setTimeout(()=>{K.scan();const el=document.querySelector('[data-flow="'+id+'"]')||hostOf(fl.slot);if(!el){console.error('[flicks-kit] flow "'+id+'" has no target on screen');return}
+    /* Scroll only the app's own scroller: scrollIntoView would also shift the page and the phone frame. */
+    const r=el.getBoundingClientRect();let sc=el.parentElement;while(sc&&!(/(auto|scroll)/.test(getComputedStyle(sc).overflowY)&&sc.scrollHeight>sc.clientHeight))sc=sc.parentElement;
+    if(sc){const c=sc.getBoundingClientRect();if(r.top<c.top-2||r.bottom>c.bottom+2){const z=c.height/(sc.clientHeight||1)||1;sc.scrollTo({top:sc.scrollTop+(r.top-c.top-(c.height-r.height)/2)/z,behavior:'smooth'})}}
+    el.classList.remove('fk-hl');void el.offsetWidth;el.classList.add('fk-hl');setTimeout(()=>el.classList.remove('fk-hl'),1800)},fl.settle||350);
+};
+function pill(root){
+  const b=document.createElement('button');b.className='fk-pill';b.setAttribute('data-flicks-button','');b.setAttribute('aria-expanded','false');b.innerHTML='Explore Flicks<svg width="12" height="12" viewBox="0 0 12 12"><path d="M2.5 4.5 6 8l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>';
+  const menu=document.createElement('div');menu.className='fk-menu';menu.setAttribute('role','menu');menu.hidden=true;
+  K.flows.forEach(f=>{const i=document.createElement('button');i.setAttribute('role','menuitem');i.dataset.go=f.id;i.textContent=f.label;i.onclick=()=>{open(false);K.go(f.id)};menu.appendChild(i)});
+  root.append(b,menu);let pos=null,drag=null,moved=false;
+  /* Layout size, not on-screen size: the root may sit inside a scaled phone frame. */
+  const box=()=>({width:root.clientWidth,height:root.clientHeight}),zoom=()=>root.getBoundingClientRect().width/(root.clientWidth||1)||1,clamp=(x,y)=>{const f=box();return{x:Math.min(Math.max(8,x),f.width-b.offsetWidth-8),y:Math.min(Math.max(8,y),f.height-b.offsetHeight-8)}};
+  function place(p){const f=box(),nav=parseFloat(getComputedStyle(root).getPropertyValue('--fk-nav'))||0;pos=clamp(p?p.x:12,p?p.y:f.height-nav-b.offsetHeight-14);b.style.left=pos.x+'px';b.style.top=pos.y+'px';
+    const up=pos.y>f.height/2;menu.style.left=Math.min(Math.max(8,pos.x),f.width-menu.offsetWidth-8)+'px';menu.style.top=up?'':pos.y+b.offsetHeight+6+'px';menu.style.bottom=up?f.height-pos.y+6+'px':'';menu.style.maxHeight=(up?pos.y:f.height-pos.y-b.offsetHeight)-20+'px'}
+  function open(v){menu.hidden=!v;b.setAttribute('aria-expanded',v);if(v)place(pos)}
+  b.addEventListener('pointerdown',e=>{b.setPointerCapture(e.pointerId);drag={x:pos.x,y:pos.y,sx:e.clientX,sy:e.clientY,z:zoom(),moved:false}});
+  b.addEventListener('pointermove',e=>{if(!drag)return;if(!drag.moved&&Math.hypot(e.clientX-drag.sx,e.clientY-drag.sy)<6)return;drag.moved=true;moved=true;open(false);place({x:drag.x+(e.clientX-drag.sx)/drag.z,y:drag.y+(e.clientY-drag.sy)/drag.z})});
+  b.addEventListener('pointerup',()=>{const d=drag;drag=null;if(d&&!d.moved)open(menu.hidden)});
+  b.addEventListener('pointercancel',()=>{drag=null});
+  document.addEventListener('pointerdown',e=>{if(!menu.hidden&&!menu.contains(e.target)&&e.target!==b&&!b.contains(e.target))open(false)},true);
+  new ResizeObserver(()=>place(moved?pos:null)).observe(root);place(null);
+  K.redock=()=>{open(false);if(!moved)place(null)};
+}
+K.init=cfg=>{
+  K.cfg=cfg;K.flows=cfg.flows;if(cfg.maxLive)K.maxLive=cfg.maxLive;
+  const st=document.createElement('style');st.textContent='.flick{position:relative;overflow:hidden;background:#111}.flick iframe{position:absolute;left:0;top:0;border:0;display:block;transform-origin:0 0;opacity:0;transition:opacity .4s}.flick.rdy iframe{opacity:1}.fk-stub{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;background:repeating-linear-gradient(45deg,#1d1d22 0 12px,#26262d 12px 24px);color:#fff;font:600 15px system-ui}.fk-stub small{font:400 11px system-ui;opacity:.7}.fk-warn{position:absolute;left:8px;bottom:8px;padding:4px 8px;border-radius:6px;background:#b00020;color:#fff;font:600 11px system-ui;z-index:2}.fk-hl{animation:fkhl 1.8s ease-out}@keyframes fkhl{0%,60%{box-shadow:0 0 0 3px var(--fk-accent,#fff),0 0 0 6px rgba(0,0,0,.35)}100%{box-shadow:0 0 0 3px transparent,0 0 0 6px transparent}}.fk-pill{position:absolute;z-index:95;display:flex;align-items:center;gap:6px;height:36px;padding:0 14px;border:0;border-radius:18px;background:var(--fk-bg,rgba(28,28,30,.92));color:var(--fk-fg,#fff);font:600 13px/1 var(--fk-font,system-ui);box-shadow:0 6px 20px rgba(0,0,0,.28);cursor:grab;touch-action:none;user-select:none;-webkit-user-select:none;white-space:nowrap}.fk-pill::after{content:"";position:absolute;inset:-5px 0}.fk-pill[aria-expanded=true] svg{transform:rotate(180deg)}.fk-menu{position:absolute;z-index:96;width:200px;overflow:auto;padding:4px 0;border-radius:14px;background:var(--fk-bg,rgba(28,28,30,.96));box-shadow:0 10px 30px rgba(0,0,0,.35)}.fk-menu[hidden]{display:none}.fk-menu button{display:block;width:100%;min-height:44px;padding:0 16px;border:0;background:none;color:var(--fk-fg,#fff);font:500 14px var(--fk-font,system-ui);text-align:left;cursor:pointer}';
+  document.head.appendChild(st);pill(document.querySelector(cfg.root));K.scan();
+};
+window.FlicksKit=window.__demo=K;
+})();
+</script>
+<script>
+FlicksKit.init({root:'#frame',maxLive:3,
+ brands:{"bose": {"name": "Bose", "size": [540, 540], "bg": "#000", "tag": "<!doctype html>\n<meta charset=utf-8>\n<meta name=ad.orientation content=portrait,landscape>\n<script>var ExitApi=window.ExitApi||{exit:function(){}},clickTag=\"${CLICK_URL_UNESC}\";<\/script>\n<script src=https://native-ads-dev.appless.workers.dev/6a9733389e74536944cd96bd_baspn2/ad.js><\/script>"}, "mastercard": {"name": "Mastercard", "size": [540, 540], "bg": "#000", "tag": "<!doctype html>\n<meta charset=utf-8>\n<meta name=ad.orientation content=portrait,landscape>\n<script>var ExitApi=window.ExitApi||{exit:function(){}};var clickTag=(function(){try{var s=(location.search||'')+'&'+((location.hash||'').replace(/^#/,''));var m=/[?&]clickTag=([^&]*)/.exec(s);return m?decodeURIComponent(m[1]):'';}catch(e){return '';}})();<\/script>\n<script>window.AD_CONFIG=window.AD_CONFIG||{};window.AD_CONFIG.dsp=\"house\";window.AD_CONFIG.clickTracker={\"mode\":\"exit\",\"template\":\"\"};<\/script>\n<script src=https://flicks.flamapp.live/f4ptyt/ad.js><\/script>"}, "amazon": {"name": "Amazon", "size": [540, 540], "bg": "#000", "tag": "<!doctype html>\n<meta charset=utf-8>\n<meta name=ad.orientation content=portrait,landscape>\n<script>var ExitApi=window.ExitApi||{exit:function(){}};var clickTag=(function(){try{var s=(location.search||'')+'&'+((location.hash||'').replace(/^#/,''));var m=/[?&]clickTag=([^&]*)/.exec(s);return m?decodeURIComponent(m[1]):'';}catch(e){return '';}})();<\/script>\n<script>window.AD_CONFIG=window.AD_CONFIG||{};window.AD_CONFIG.dsp=\"dv360_studio\";window.AD_CONFIG.publisherInfo={\"publisher_id\":\"${PUBLISHER_ID}\",\"adsxt_publisher_id\":\"${ADSXT_PUBLISHER_ID}\",\"universal_site_id\":\"${UNIVERSAL_SITE_ID}\",\"source_url\":\"${SOURCE_URL}\",\"source_url_enc\":\"${SOURCE_URL_ENC}\",\"adsxt_ad_system_domain\":\"${ADSXT_AD_SYSTEM_DOMAIN}\"};window.AD_CONFIG.clickTracker={\"mode\":\"exit\",\"template\":\"\"};<\/script>\n<script src=https://native-ads-dev.appless.workers.dev/qd1c09/ad.js><\/script>"}, "dyson": {"name": "Dyson", "size": [540, 540], "bg": "#000", "tag": "<!doctype html>\n<meta charset=utf-8>\n<meta name=ad.orientation content=portrait,landscape>\n<style>html,body{margin:0;height:100%}</style>\n<script>var ExitApi=window.ExitApi||{exit:function(){}};var clickTag=(function(){try{var s=(location.search||\"\")+\"&\"+((location.hash||\"\").replace(/^#/,\"\"));var m=/[?&]clickTag=([^&]*)/.exec(s);return m?decodeURIComponent(m[1]):\"\";}catch(e){return \"\";}})();<\/script>\n<script src=https://native-ads-dev.appless.workers.dev/6a8e82a03252dba34b484fa9_sorzz1/ad.js><\/script>"}, "bestbuy": {"name": "Best Buy", "size": [540, 540], "bg": "#000", "tag": "<!doctype html>\n<meta charset=utf-8>\n<meta name=ad.orientation content=portrait,landscape>\n<style>html,body{margin:0;height:100%}</style>\n<script>var ExitApi=window.ExitApi||{exit:function(){}};var clickTag=(function(){try{var s=(location.search||\"\")+\"&\"+((location.hash||\"\").replace(/^#/,\"\"));var m=/[?&]clickTag=([^&]*)/.exec(s);return m?decodeURIComponent(m[1]):\"\";}catch(e){return \"\";}})();<\/script>\n<script src=https://native-ads-dev.appless.workers.dev/6a96c6969e74536944c4167f_rakkk2/ad.js><\/script>"}, "att": {"name": "AT&T", "size": [350, 350], "bg": "#000", "tag": "<!doctype html>\n<meta charset=utf-8>\n<meta name=ad.orientation content=portrait,landscape>\n<script>var ExitApi=window.ExitApi||{exit:function(){}};var clickTag=(function(){try{var s=(location.search||'')+'&'+((location.hash||'').replace(/^#/,''));var m=/[?&]clickTag=([^&]*)/.exec(s);return m?decodeURIComponent(m[1]):'';}catch(e){return '';}})();<\/script>\n<script>window.AD_CONFIG=window.AD_CONFIG||{};window.AD_CONFIG.dsp=\"dv360_studio\";window.AD_CONFIG.publisherInfo={\"publisher_id\":\"${PUBLISHER_ID}\",\"adsxt_publisher_id\":\"${ADSXT_PUBLISHER_ID}\",\"universal_site_id\":\"${UNIVERSAL_SITE_ID}\",\"source_url\":\"${SOURCE_URL}\",\"source_url_enc\":\"${SOURCE_URL_ENC}\",\"adsxt_ad_system_domain\":\"${ADSXT_AD_SYSTEM_DOMAIN}\"};window.AD_CONFIG.clickTracker={\"mode\":\"exit\",\"template\":\"\"};<\/script>\n<script src=https://native-ads-dev.appless.workers.dev/g22asr/ad.js><\/script>"}, "eight": {"name": "Eight Sleep", "size": [540, 540], "bg": "#000", "tag": "<!doctype html>\n<meta charset=utf-8>\n<meta name=ad.orientation content=portrait,landscape>\n<style>html,body{margin:0;height:100%}</style>\n<script>var ExitApi=window.ExitApi||{exit:function(){}};var clickTag=(function(){try{var s=(location.search||\"\")+\"&\"+((location.hash||\"\").replace(/^#/,\"\"));var m=/[?&]clickTag=([^&]*)/.exec(s);return m?decodeURIComponent(m[1]):\"\";}catch(e){return \"\";}})();<\/script>\n<script src=https://flicks.flamapp.live/s/6b0d7af20f7328392a8d545c/ad.js><\/script>"}, "bofa": {"name": "Bank of America", "size": [540, 540], "bg": "#000", "tag": "<!doctype html>\n<meta charset=utf-8>\n<meta name=ad.orientation content=portrait,landscape>\n<script>var ExitApi=window.ExitApi||{exit:function(){}};var clickTag=(function(){try{var s=(location.search||'')+'&'+((location.hash||'').replace(/^#/,''));var m=/[?&]clickTag=([^&]*)/.exec(s);return m?decodeURIComponent(m[1]):'';}catch(e){return '';}})();<\/script>\n<script>window.AD_CONFIG=window.AD_CONFIG||{};window.AD_CONFIG.dsp=\"dv360_studio\";window.AD_CONFIG.publisherInfo={\"publisher_id\":\"${PUBLISHER_ID}\",\"adsxt_publisher_id\":\"${ADSXT_PUBLISHER_ID}\",\"universal_site_id\":\"${UNIVERSAL_SITE_ID}\",\"source_url\":\"${SOURCE_URL}\",\"source_url_enc\":\"${SOURCE_URL_ENC}\",\"adsxt_ad_system_domain\":\"${ADSXT_AD_SYSTEM_DOMAIN}\"};window.AD_CONFIG.clickTracker={\"mode\":\"exit\",\"template\":\"\"};<\/script>\n<script src=https://flicks.flamapp.live/xbheo7/ad.js><\/script>"}, "gopro": {"name": "GoPro", "size": [540, 540], "bg": "#000", "tag": "<!doctype html>\n<meta charset=utf-8>\n<meta name=ad.orientation content=portrait,landscape>\n<style>html,body{margin:0;height:100%}</style>\n<script>var ExitApi=window.ExitApi||{exit:function(){}};var clickTag=(function(){try{var s=(location.search||\"\")+\"&\"+((location.hash||\"\").replace(/^#/,\"\"));var m=/[?&]clickTag=([^&]*)/.exec(s);return m?decodeURIComponent(m[1]):\"\";}catch(e){return \"\";}})();<\/script>\n<script src=https://native-ads-dev.appless.workers.dev/6a96c6969e74536944c4167f_dncsp6/ad.js><\/script>"}, "acer": {"name": "Acer", "size": [360, 640], "bg": "#000", "tag": "<!doctype html>\n<meta charset=utf-8>\n<meta name=ad.orientation content=portrait,landscape>\n<script>var ExitApi=window.ExitApi||{exit:function(){}},clickTag=\"${CLICK_URL_UNESC}\";<\/script>\n<script src=\"https://storage.googleapis.com/bucket-fi-development-apps-5b0640d5/app/abc/videos/eeeu318dko8uchkx61k7dwza.js\"><\/script>"}},
+ flows:[
+  {id:"bill",label:"1. Billboard (top of homepage)",slot:"bill-bose",go(){}},
+  {id:"mrec",label:"2. Medium rectangle (right rail)",slot:"mrec-mastercard",go(){}},
+  {id:"feed",label:"3. In-feed sponsored unit",slot:"feed-amazon",go(){}},
+  {id:"best",label:"4. Sponsored card in Best lists",slot:"best-bestbuy",go(){}},
+  {id:"bill2",label:"5. Mid-page billboard",slot:"bill2-att",go(){}},
+  {id:"inart",label:"6. In-article unit",slot:"inart-dyson",go(){}},
+  {id:"half",label:"7. Half page (right rail)",slot:"half-acer",go(){}},
+  {id:"well",label:"8. Wellness section unit",slot:"well-eight",go(){}},
+  {id:"money",label:"9. Money section unit",slot:"money-bofa",go(){}},
+  {id:"mrec2",label:"10. Medium rectangle (sticky rail)",slot:"mrec2-gopro",go(){}}
+ ],
+ onCta(slot,url){if(url)window.open(url,'_blank','noopener')}
+});
+(function(){var f=new URLSearchParams(location.search).get('f');if(f){var fl=FlicksKit.flows[+f-1];if(fl)setTimeout(function(){FlicksKit.go(fl.id)},600)}})();
+</script>
+</body>
+</html>

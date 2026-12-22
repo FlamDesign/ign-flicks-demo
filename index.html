@@ -3,172 +3,111 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>Best Gaming Headsets 2026 - IGN (Flicks concept)</title>
-<style>
-:root{--red:#bf1313;--ink:#121212;--mut:#6b6b6b;--line:#e6e6e6;--bg:#fff;--fk-accent:#bf1313;--fk-font:Inter,system-ui,-apple-system,Segoe UI,Roboto,sans-serif}
+<meta name="robots" content="noindex">
+<title>Flicks on IGN: placements concept by Flam</title>
+<style>:root{--bg:#0d0e12;--bar:#0d0e12;--panel:#16181f;--ink:#f3f4f7;--mut:#9097a6;--line:#262a35;--chip:#1d2029;--ph:#1d2029;--acc:#c8ff3e;--accink:#0d0e12;--acc2:#c8ff3e;--good:#63e08b;--r:10px;--body:Georgia,'Times New Roman',serif;--fk-accent:#c8ff3e;--fk-font:Inter,system-ui,-apple-system,'Segoe UI',Roboto,sans-serif}
+.herowrap{padding:18px 0 4px}
+.herounit{max-width:1100px;margin:0 auto}
+.herounit .flick{width:100%;aspect-ratio:16/9;border-radius:var(--r)}
+.herobar{display:flex;align-items:center;gap:12px;padding:10px 2px 0;font:500 13px var(--fk-font);color:var(--mut)}
+.herobar b{color:var(--ink);font-weight:700}
+.vrow{display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:28px;align-items:start}
+.vplayer{aspect-ratio:16/9;border-radius:var(--r);position:relative}
+.vplayer::after{content:"";position:absolute;left:50%;top:50%;width:64px;height:64px;margin:-32px;border-radius:50%;background:rgba(0,0,0,.55) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath fill='%23fff' d='M9 6v12l10-6z'/%3E%3C/svg%3E") center/30px no-repeat}
+.score{display:inline-grid;place-items:center;width:34px;height:34px;border-radius:8px;background:var(--acc);color:var(--accink);font:800 15px var(--fk-font);margin-right:8px}
+@media (max-width:980px){.vrow{grid-template-columns:1fr}.vrow .tall{justify-self:center}.herowrap{padding-top:10px}}
+
 *{box-sizing:border-box}
 html,body{margin:0;height:100%;background:var(--bg);color:var(--ink);font-family:var(--fk-font);-webkit-font-smoothing:antialiased}
 #frame{position:fixed;inset:0;overflow:hidden;--fk-nav:0px}
 #app{position:absolute;inset:0;overflow-y:auto;overflow-x:hidden}
-a{color:inherit;text-decoration:none}
-/* top bar */
-.top{position:sticky;top:0;z-index:50;background:#fff;border-bottom:1px solid var(--line)}
-.bar{max-width:1280px;margin:0 auto;height:60px;display:flex;align-items:center;gap:22px;padding:0 20px}
-.logo{display:flex;align-items:center;justify-content:center;width:52px;height:36px;background:var(--red);color:#fff;font:900 21px/1 Arial Black,Arial,sans-serif;letter-spacing:-1px;border-radius:3px}
-.nav{display:flex;gap:20px;font:700 14px/1 var(--fk-font);white-space:nowrap;overflow:hidden}
-.nav a{opacity:.85}.nav a.on{color:var(--red);opacity:1}
+a{color:inherit;text-decoration:none}button{font-family:inherit;cursor:pointer}
+.top{position:sticky;top:0;z-index:50;background:var(--bar);border-bottom:1px solid var(--line)}
+.bar{max-width:1240px;margin:0 auto;height:58px;display:flex;align-items:center;gap:22px;padding:0 20px}
+.mark{display:flex;align-items:center;gap:10px;font:800 17px/1 var(--fk-font);letter-spacing:-.01em;white-space:nowrap}
+.mark i{display:grid;place-items:center;width:30px;height:30px;border-radius:9px;background:var(--acc);color:var(--accink);font:900 15px/1 var(--fk-font);font-style:normal}
+.mark small{font:600 10px/1 var(--fk-font);letter-spacing:.08em;text-transform:uppercase;color:var(--mut);border:1px solid var(--line);padding:4px 6px;border-radius:5px}
+.nav{display:flex;gap:20px;font:600 14px/1 var(--fk-font);white-space:nowrap;overflow:hidden}
+.nav a{opacity:.8}.nav a.on{opacity:1;color:var(--acc2)}
 .sp{flex:1}
-.ic{width:34px;height:34px;border-radius:50%;display:grid;place-items:center;border:0;background:#f2f2f2;color:#222}
-.sign{height:34px;padding:0 14px;border-radius:17px;border:0;background:var(--ink);color:#fff;font:700 13px var(--fk-font)}
-.sub{max-width:1280px;margin:0 auto;padding:0 20px;height:40px;display:flex;gap:18px;align-items:center;font:600 13px var(--fk-font);color:var(--mut);white-space:nowrap;overflow:hidden}
+.ic{width:34px;height:34px;border-radius:50%;display:grid;place-items:center;border:0;background:var(--chip);color:var(--ink)}
+.sign{height:34px;padding:0 14px;border-radius:17px;border:0;background:var(--ink);color:var(--bg);font:700 13px var(--fk-font)}
+.sub{max-width:1240px;margin:0 auto;padding:0 20px;height:38px;display:flex;gap:18px;align-items:center;font:500 13px var(--fk-font);color:var(--mut);white-space:nowrap;overflow:hidden}
 .sub b{color:var(--ink)}
-/* ad furniture */
-.adl{font:600 10px/1 var(--fk-font);letter-spacing:.08em;text-transform:uppercase;color:#9a9a9a;text-align:center;margin:0 0 6px}
-.bill{max-width:1010px;margin:18px auto 6px;padding:0 20px}
-.billbox{display:flex;height:300px;background:#000;overflow:hidden;border-radius:2px}
-.billband{flex:1;display:flex;flex-direction:column;justify-content:center;padding:0 40px;color:#fff;background:radial-gradient(120% 140% at 0% 50%,#2a2a2a,#000 70%)}
-.billband .bw{font:800 34px/1 Georgia,'Times New Roman',serif;letter-spacing:.32em}
-.billband p{margin:14px 0 22px;font:500 15px/1.4 var(--fk-font);color:#cfcfcf;max-width:340px}
-.btn{align-self:flex-start;height:40px;padding:0 20px;border-radius:20px;border:0;background:#fff;color:#000;font:700 14px var(--fk-font);cursor:pointer}
-.billbox .flick{width:300px;height:300px;flex:0 0 300px}
-/* page grid */
-.wrap{max-width:1068px;margin:0 auto;padding:22px 20px 80px;display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:40px}
-.crumb{font:700 12px var(--fk-font);color:var(--red);text-transform:uppercase;letter-spacing:.06em}
-h1{font:800 40px/1.12 var(--fk-font);margin:10px 0 12px;letter-spacing:-.01em}
-.dek{font:400 19px/1.45 var(--fk-font);color:#333;margin:0 0 18px}
-.by{display:flex;align-items:center;gap:10px;font:500 13px var(--fk-font);color:var(--mut);padding-bottom:16px;border-bottom:1px solid var(--line)}
-.av{width:36px;height:36px;border-radius:50%;background:#c9c9c9 center/cover}
-.by b{color:var(--ink)}
-.share{margin-left:auto;display:flex;gap:8px}
-.hero{margin:20px 0 8px;aspect-ratio:16/9;background:#222 center/cover;border-radius:4px}
-.cap{font:400 12px var(--fk-font);color:var(--mut);margin-bottom:22px}
-.body p{font:400 18px/1.7 Georgia,'Times New Roman',serif;margin:0 0 22px;color:#1d1d1d}
-.body h2{font:800 26px/1.2 var(--fk-font);margin:34px 0 12px}
-.pick{border:1px solid var(--line);border-radius:6px;padding:16px;display:flex;gap:16px;margin:0 0 26px}
-.pick .im{width:140px;height:100px;flex:0 0 140px;border-radius:4px;background:#ddd center/cover}
-.pick h3{margin:0 0 6px;font:800 18px var(--fk-font)}
-.pick .sc{display:inline-grid;place-items:center;width:38px;height:38px;border-radius:50%;background:var(--red);color:#fff;font:800 15px var(--fk-font);float:right;margin-left:10px}
-.body .adl{font:600 10px/1 var(--fk-font)!important;letter-spacing:.08em;color:#9a9a9a;margin:0 0 6px}
-.pick p{font:400 14px/1.5 var(--fk-font)!important;color:#444;margin:0!important}
-.inart{margin:8px auto 30px;max-width:480px}
-.inart .flick{width:100%;aspect-ratio:1}
-/* deals module */
-.deals{border-top:3px solid var(--ink);padding-top:14px;margin:36px 0 20px}
-.deals h4{margin:0 0 14px;font:800 20px var(--fk-font);display:flex;align-items:center;gap:10px}
-.tagp{font:700 11px var(--fk-font);background:#ffe14d;color:#000;padding:3px 7px;border-radius:3px}
-.dgrid{display:grid;grid-template-columns:1.25fr 1fr;gap:18px;align-items:start}
-.dcard{border:1px solid var(--line);border-radius:6px;overflow:hidden}
-.dcard .flick{width:100%;aspect-ratio:1}
-.dmeta{padding:12px 14px 14px;display:flex;align-items:center;gap:10px}
-.dmeta small{display:block;font:600 11px var(--fk-font);color:var(--mut);text-transform:uppercase;letter-spacing:.06em}
-.dmeta b{font:800 15px var(--fk-font)}
-.dmeta .btn{margin-left:auto;background:#0046be;color:#fff;align-self:center}
-.dlist{display:flex;flex-direction:column;gap:12px}
-.dl{display:flex;gap:12px;padding-bottom:12px;border-bottom:1px solid var(--line);font:600 14px/1.35 var(--fk-font)}
-.dl .im{width:72px;height:72px;flex:0 0 72px;border-radius:4px;background:#ddd center/cover}
-.dl em{display:block;font-style:normal;color:#0a8a3a;font-weight:800;margin-top:4px}
-/* rail */
+.adl{font:600 10px/1 var(--fk-font);letter-spacing:.08em;text-transform:uppercase;color:var(--mut);text-align:center;margin:0 0 6px}
+.page{max-width:1240px;margin:0 auto;padding:0 20px}
+.im{background:var(--ph) center/cover}
+.grid{display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:36px;margin-top:28px}
 .rail{display:flex;flex-direction:column;gap:28px}
+.sticky{position:sticky;top:112px}
+h2.sec{font:800 22px/1.2 var(--fk-font);margin:0 0 16px;padding-top:12px;border-top:3px solid var(--ink);display:flex;align-items:center;gap:10px}
+.cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.card .im{aspect-ratio:16/9;border-radius:var(--r)}
+.card h3{font:700 16px/1.3 var(--fk-font);margin:10px 0 6px}
+.card p,.meta{font:500 12px/1.4 var(--fk-font);color:var(--mut);margin:0}
+.kick{font:700 11px/1 var(--fk-font);letter-spacing:.07em;text-transform:uppercase;color:var(--acc2)}
+.row{display:flex;gap:16px;padding:16px 0;border-bottom:1px solid var(--line)}
+.row .im{width:220px;aspect-ratio:16/9;flex:0 0 220px;border-radius:var(--r)}
+.row h3{font:700 19px/1.25 var(--fk-font);margin:6px 0 6px}
+.row p{font:400 14px/1.5 var(--fk-font);color:var(--mut);margin:0 0 8px}
+.spon{border:1px solid var(--line);border-radius:var(--r);background:var(--panel);padding:14px;margin:18px 0;display:grid;grid-template-columns:300px minmax(0,1fr);gap:18px;align-items:center}
+.spon .flick{width:300px;height:300px;border-radius:calc(var(--r) - 2px)}
+.spon h3{font:800 22px/1.2 var(--fk-font);margin:8px 0}
+.spon p{font:400 14px/1.5 var(--fk-font);color:var(--mut);margin:0}
 .mrec .flick{width:300px;height:300px}
-.trend h5{margin:0 0 10px;font:800 16px var(--fk-font);border-top:3px solid var(--ink);padding-top:10px}
-.tr{display:flex;gap:10px;padding:10px 0;border-bottom:1px solid var(--line);font:700 13px/1.35 var(--fk-font)}
-.tr .im{width:84px;height:56px;flex:0 0 84px;border-radius:3px;background:#ddd center/cover}
-.sticky{position:sticky;top:120px}
-.half .flick{width:300px;height:533px}
-.foot{border-top:1px solid var(--line);padding:22px 20px 90px;text-align:center;font:500 12px var(--fk-font);color:var(--mut)}
-.concept{position:fixed;right:10px;bottom:10px;z-index:90;font:600 10px var(--fk-font);color:#fff;background:rgba(0,0,0,.55);padding:4px 8px;border-radius:10px;pointer-events:none}
-@media (max-width:1100px){.nav a:nth-child(n+7){display:none}}
+.half .flick{width:300px;height:600px}
+.tall .flick{width:300px;height:533px}
+.list h5{margin:0 0 6px;font:800 16px var(--fk-font);border-top:3px solid var(--ink);padding-top:10px}
+.tr{display:flex;gap:10px;padding:10px 0;border-bottom:1px solid var(--line);font:600 13px/1.35 var(--fk-font)}
+.tr .im{width:84px;height:56px;flex:0 0 84px;border-radius:4px}
+.tr b{font:800 20px/1 var(--fk-font);color:var(--mut);width:20px}
+.band{margin:34px 0;padding:18px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.billbox{max-width:970px;margin:0 auto;height:250px;display:flex;overflow:hidden;border-radius:var(--r);background:#000;color:#fff}
+.billbox .flick{width:250px;height:250px;flex:0 0 250px}
+.billtxt{flex:1;display:flex;flex-direction:column;justify-content:center;padding:0 38px;background:radial-gradient(120% 140% at 0% 50%,#2a2a30,#000 70%)}
+.billtxt b{font:800 34px/1.05 var(--fk-font);letter-spacing:-.01em}
+.billtxt span{font:500 14px/1.4 var(--fk-font);color:#c9c9cf;margin-top:10px}
+.art{max-width:720px}
+.art h1{font:800 36px/1.14 var(--fk-font);letter-spacing:-.01em;margin:10px 0 12px}
+.art .dek{font:400 18px/1.5 var(--fk-font);color:var(--mut);margin:0 0 16px}
+.by{display:flex;align-items:center;gap:10px;font:500 13px var(--fk-font);color:var(--mut);padding-bottom:14px;border-bottom:1px solid var(--line)}
+.by .av{width:34px;height:34px;border-radius:50%}
+.by b{color:var(--ink)}
+.art .lead{aspect-ratio:16/9;border-radius:var(--r);margin:18px 0}
+.art p.t{font:400 18px/1.7 var(--body);margin:0 0 20px}
+.inart{margin:10px auto 28px;max-width:480px}
+.inart .flick{width:100%;aspect-ratio:1}
+.deal{border:1px solid var(--line);border-radius:var(--r);overflow:hidden;background:var(--panel)}
+.deal .flick{width:100%;aspect-ratio:1}
+.deal .im{aspect-ratio:1}
+.deal div.d{padding:10px 12px 12px;font:600 13px/1.35 var(--fk-font)}
+.deal em{display:block;font-style:normal;color:var(--good);font-weight:800;margin-top:4px}
+.deals{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+.foot{border-top:1px solid var(--line);margin-top:50px;padding:22px 20px 90px;text-align:center;font:500 12px/1.5 var(--fk-font);color:var(--mut)}
+.concept{position:fixed;right:10px;bottom:10px;z-index:90;font:600 10px var(--fk-font);color:#fff;background:rgba(0,0,0,.6);padding:4px 8px;border-radius:10px;pointer-events:none}
+@media (max-width:1100px){.nav a:nth-child(n+6){display:none}}
 @media (max-width:980px){
- .wrap{grid-template-columns:1fr;gap:0}
- .rail{order:2;align-items:center}
+ .nav,.sub .x,.sign{display:none}
+ .page{padding:0 14px}
+ .grid{grid-template-columns:1fr;gap:26px}
+ .rail{align-items:center}.rail .list{width:100%}
  .sticky{position:static}
- .nav,.sub span.x{display:none}
- .bill{padding:0}.billbox{flex-direction:column;height:auto}
- .billband{padding:18px 18px 16px}.billband .bw{font-size:24px}.billband p{margin:8px 0 12px;font-size:14px}
- .billbox .flick{width:100%;height:auto;aspect-ratio:1;flex:none}
- h1{font-size:29px}.dek{font-size:17px}
- .body p{font-size:17px}
- .dgrid{grid-template-columns:1fr}
- .mrec .flick{width:min(300px,86vw);height:min(300px,86vw)}
- .half .flick{width:min(300px,86vw);height:calc(min(300px,86vw)*1.7778)}
+ .cards{grid-template-columns:1fr 1fr;gap:14px}
+ .row .im{width:120px;flex-basis:120px}.row h3{font-size:16px}.row p{display:none}
+ .spon{grid-template-columns:1fr}.spon .flick{width:100%;height:auto;aspect-ratio:1}
+ .billbox{flex-direction:column;height:auto}.billbox .flick{width:100%;height:auto;aspect-ratio:1;flex:none}
+ .billtxt{padding:16px}.billtxt b{font-size:24px}
+ .art h1{font-size:27px}.art p.t{font-size:17px}
+ .deals{grid-template-columns:1fr 1fr}
+ .mrec .flick,.half .flick,.tall .flick{width:min(300px,86vw)}
+ .mrec .flick{height:min(300px,86vw)}.half .flick{height:calc(min(300px,86vw)*2)}.tall .flick{height:calc(min(300px,86vw)*1.7778)}
 }
 </style>
 </head>
 <body>
 <div id="frame"><div id="app">
-<header class="top">
-  <div class="bar">
-    <a class="logo" href="#" aria-label="IGN home">IGN</a>
-    <nav class="nav"><a href="#">Games</a><a href="#">Movies</a><a href="#">TV</a><a href="#">Comics</a><a class="on" href="#">Tech</a><a href="#">Reviews</a><a href="#">Deals</a><a href="#">Guides</a><a href="#">Videos</a></nav>
-    <div class="sp"></div>
-    <button class="ic" aria-label="Search"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg></button>
-    <button class="sign">Sign in</button>
-  </div>
-  <div class="sub"><b>Trending</b><span>The Game Awards 2026</span><span>Black Friday Deals</span><span class="x">Switch 2 Games</span><span class="x">PS5 Pro</span><span class="x">GTA 6</span></div>
-</header>
-
-<section class="bill" data-flow="bill">
-  <p class="adl">Advertisement</p>
-  <div class="billbox">
-    <div class="billband"><div class="bw">SONY</div><p>Sound, vision and play, engineered inside out.</p><button class="btn" onclick="FlicksKit.pressCta('bill-sony')">Explore</button></div>
-    <div class="flick" data-slot="bill-sony" data-brand="sony" data-cta="native"></div>
-  </div>
-</section>
-
-<div class="wrap">
-  <main>
-    <div class="crumb">Tech · Buyer's Guide</div>
-    <h1>The Best Gaming Headsets of 2026</h1>
-    <p class="dek">From wireless all-rounders to tournament-grade wired cans, these are the headsets we would actually buy this holiday season.</p>
-    <div class="by"><div class="av" style="background-image:url(https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=80&h=80&fit=crop)"></div><div><b>Marcus Hale</b><br>Updated Nov 25, 2026 9:12 AM</div>
-      <div class="share"><button class="ic" aria-label="Share"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M4 12v7a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-7M16 6l-4-4-4 4M12 2v13"/></svg></button><button class="ic" aria-label="Comments"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg></button></div></div>
-    <div class="hero" style="background-image:url(https://images.unsplash.com/photo-1599669454699-248893623440?w=1200&q=80)"></div>
-    <div class="cap">Our test bench for this year's round-up.</div>
-    <div class="body">
-      <p>A good headset does more work than almost any other piece of kit on your desk. It decides whether you hear the footstep behind you, whether your squad can understand you, and whether a four-hour session ends with sore ears. We spent the last two months testing 31 headsets across PC, PS5, Xbox and Switch 2 to find the ones worth your money.</p>
-      <p>Our scores weigh sound, mic quality, comfort over long sessions, battery life and build. Prices change fast around Black Friday, so check the deals below before you buy.</p>
-
-      <div class="inart" data-flow="inart"><p class="adl">Advertisement</p><div class="flick" data-slot="inart-gopro" data-brand="gopro"></div></div>
-
-      <h2>Best overall</h2>
-      <div class="pick"><div class="im" style="background-image:url(https://images.unsplash.com/photo-1618366712010-f4ae9c647dcb?w=400&q=70)"></div><div><span class="sc">9</span><h3>Pick 1: the wireless all-rounder</h3><p>Rich, well-balanced sound, a mic that cuts through noise and 40 hours of battery. It works across every console we tried.</p></div></div>
-      <p>The best headsets this year all moved in the same direction: lighter frames, longer battery and low-latency wireless that finally feels as fast as a cable. Our top pick does all three without asking you to pay flagship money.</p>
-      <h2>Best for competitive play</h2>
-      <div class="pick"><div class="im" style="background-image:url(https://images.unsplash.com/photo-1612444530582-fc66183b16f7?w=400&q=70)"></div><div><span class="sc">9</span><h3>Pick 2: the tournament wired set</h3><p>Tight imaging that makes positional audio easy to read, plus a detachable broadcast-grade mic.</p></div></div>
-      <p>If you play shooters, imaging matters more than bass. Our competitive pick puts every sound exactly where it should be, which is the difference between reacting and guessing.</p>
-
-      <section class="deals" data-flow="deals">
-        <h4>IGN Deals <span class="tagp">Black Friday</span></h4>
-        <div class="dgrid">
-          <div class="dcard"><p class="adl" style="margin-top:8px">Sponsored</p><div class="flick" data-slot="deal-bestbuy" data-brand="bestbuy" data-cta="native"></div>
-            <div class="dmeta"><div><small>Best Buy</small><b>Holiday tech, picked your way</b></div><button class="btn" onclick="FlicksKit.pressCta('deal-bestbuy')">Shop now</button></div></div>
-          <div class="dlist">
-            <div class="dl"><div class="im" style="background-image:url(https://images.unsplash.com/photo-1606144042614-b2417e99c4e3?w=200&q=70)"></div><div>Console bundle with extra controller<em>Save $70</em></div></div>
-            <div class="dl"><div class="im" style="background-image:url(https://images.unsplash.com/photo-1587829741301-dc798b83add3?w=200&q=70)"></div><div>Mechanical keyboard, hot-swap switches<em>Save $40</em></div></div>
-            <div class="dl"><div class="im" style="background-image:url(https://images.unsplash.com/photo-1527814050087-3793815479db?w=200&q=70)"></div><div>Lightweight wireless gaming mouse<em>Save $35</em></div></div>
-          </div>
-        </div>
-      </section>
-
-      <h2>Best budget pick</h2>
-      <div class="pick"><div class="im" style="background-image:url(https://images.unsplash.com/photo-1484704849700-f032a568e944?w=400&q=70)"></div><div><span class="sc">8</span><h3>Pick 3: the under-$80 option</h3><p>Not the last word in detail, but comfortable, durable and far better than the headset in the box.</p></div></div>
-      <p>You do not need to spend big to get a big upgrade. Our budget pick is the one we hand to friends who ask for something that just works.</p>
-      <h2>How we test</h2>
-      <p>Every headset gets at least a week of daily use across multiple platforms. We run the same reference tracks, record mic samples in a quiet room and a noisy one, and wear each set for a full evening session to judge comfort.</p>
-    </div>
-  </main>
-
-  <aside class="rail">
-    <div class="mrec" data-flow="mrec"><p class="adl">Advertisement</p><div class="flick" data-slot="mrec-logitech" data-brand="logitech"></div></div>
-    <div class="trend"><h5>Trending on IGN</h5>
-      <div class="tr"><div class="im" style="background-image:url(https://images.unsplash.com/photo-1542751371-adc38448a05e?w=200&q=70)"></div>Every winner at The Game Awards 2026</div>
-      <div class="tr"><div class="im" style="background-image:url(https://images.unsplash.com/photo-1511512578047-dfb367046420?w=200&q=70)"></div>The best PS5 deals live right now</div>
-      <div class="tr"><div class="im" style="background-image:url(https://images.unsplash.com/photo-1550745165-9bc0b252726f?w=200&q=70)"></div>25 best retro games of all time</div>
-    </div>
-    <div class="sticky half" data-flow="half"><p class="adl">Advertisement</p><div class="flick" data-slot="half-acer" data-brand="acer"></div></div>
-  </aside>
-</div>
-<footer class="foot">Concept by Flam for partner conversations. Not affiliated with or endorsed by IGN or the advertisers shown. Photos via Unsplash.</footer>
+<header class="top"><div class="bar"><a class="mark" href="#"><i>F</i>Flicks on IGN<small>Concept</small></a><nav class="nav"><a class="on" href="#">Games</a><a href="#">Movies</a><a href="#">TV</a><a href="#">Tech</a><a href="#">Reviews</a><a href="#">Deals</a><a href="#">Guides</a><a href="#">Videos</a></nav><div class="sp"></div><button class="ic" aria-label="Search"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg></button><button class="sign">Sign in</button></div><div class="sub"><b>Trending</b><span>Winter release calendar</span><span>Holiday deals</span><span class="x">Game of the year picks</span><span class="x">Handheld buying guide</span><span class="x">Trailers this week</span></div></header><div class="page"><section class="herowrap" data-flow="hero"><p class="adl">Advertisement</p><div class="herounit"><div class="flick" data-slot="hero-gta" data-brand="gta"></div><div class="herobar"><b>Grand Theft Auto VI</b><span>Tap a scene to switch the story</span></div></div></section><div class="grid"><main><h2 class="sec">Latest</h2><a class="row" href="#"><div class="im" style="background-image:url(https://images.unsplash.com/photo-1542751371-adc38448a05e?w=600&q=70&auto=format&fit=crop)"></div><div><span class="kick">News</span><h3>Every big game still to come this winter, in one calendar</h3><p>Dates move every week. This is the list we keep updating as studios confirm their plans.</p><span class="meta">Dana Whitlock · 2h ago</span></div></a><a class="row" href="#"><div class="im" style="background-image:url(https://images.unsplash.com/photo-1511512578047-dfb367046420?w=600&q=70&auto=format&fit=crop)"></div><div><span class="kick">Preview</span><h3>We played four hours of the open-world sequel everyone is waiting for</h3><p>Bigger map, smarter crowds and a heist system that rewards planning.</p><span class="meta">Marcus Hale · 4h ago</span></div></a><div class="spon" data-flow="feed"><div class="flick" data-slot="feed-hexed" data-brand="hexed"></div><div><span class="kick">Sponsored · Hexed</span><h3>Pick your side before you watch</h3><p>Tap a variant inside the Flick to change what plays.</p></div></div><a class="row" href="#"><div class="im" style="background-image:url(https://images.unsplash.com/photo-1550745165-9bc0b252726f?w=600&q=70&auto=format&fit=crop)"></div><div><span class="kick">Feature</span><h3>The 25 best co-op games to play with friends this holiday</h3><p>Couch co-op, online squads and a few that are best with total strangers.</p><span class="meta">Priya Raman · 6h ago</span></div></a><a class="row" href="#"><div class="im" style="background-image:url(https://images.unsplash.com/photo-1606144042614-b2417e99c4e3?w=600&q=70&auto=format&fit=crop)"></div><div><span class="kick">Review</span><h3><span class="score">8</span>A handheld that finally gets battery life right</h3><p>A week of commutes, flights and late nights with the new portable.</p><span class="meta">Leo Brandt · 9h ago</span></div></a><section class="band" data-flow="bill"><p class="adl">Advertisement</p><div class="billbox"><div class="billtxt"><b>The Thomas Crown Affair</b><span>Only in theaters March 5</span></div><div class="flick" data-slot="bill-crown" data-brand="crown"></div></div></section><h2 class="sec">Videos</h2><div class="vrow" data-flow="vid"><div><div class="im vplayer" style="background-image:url(https://images.unsplash.com/photo-1478720568477-152d9b164e26?w=1200&q=70&auto=format&fit=crop)"></div><h3 style="font:700 20px/1.3 var(--fk-font);margin:12px 0 4px">This week in trailers: everything worth watching</h3><p class="meta">12:48 · Video team</p></div><div class="tall"><p class="adl">Advertisement</p><div class="flick" data-slot="vid-acer" data-brand="acer"></div></div></div><h2 class="sec" style="margin-top:36px">Featured guide</h2><article class="art"><span class="kick">Tech · Buyer's guide</span><h1>The best gaming headsets to buy right now</h1><p class="dek">From wireless all-rounders to tournament-grade wired sets, these are the ones we would spend our own money on.</p><div class="by"><div class="im av" style="background-image:url(https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=80&q=70&auto=format&fit=crop)"></div><div><b>Marcus Hale</b><br>Updated Dec 22, 2026</div></div><div class="im lead" style="background-image:url(https://images.unsplash.com/photo-1599669454699-248893623440?w=1200&q=70&auto=format&fit=crop)"></div><p class="t">A good headset does more work than almost any other piece of kit on your desk. It decides whether you hear the footstep behind you, whether your squad can understand you, and whether a four-hour session ends with sore ears.</p><p class="t">We tested 31 headsets across PC and consoles over two months. Our scores weigh sound, mic quality, comfort over long sessions, battery life and build.</p><div class="inart" data-flow="inart"><p class="adl">Advertisement</p><div class="flick" data-slot="inart-spaceballs" data-brand="spaceballs"></div></div><p class="t">The best headsets this year all moved in the same direction: lighter frames, longer battery and low-latency wireless that feels as fast as a cable. Our top pick does all three without flagship pricing.</p></article><h2 class="sec" style="margin-top:36px">Deals</h2><div class="deals"><div class="deal" data-flow="deal"><div class="flick" data-slot="deal-sony" data-brand="sony"></div><div class="d"><span class="meta">Sponsored · Sony</span><br>Pick your setup</div></div><div class="deal"><div class="im" style="background-image:url(https://images.unsplash.com/photo-1606144042614-b2417e99c4e3?w=400&q=70&auto=format&fit=crop)"></div><div class="d">Console bundle with extra controller<em>Save $70</em></div></div><div class="deal"><div class="im" style="background-image:url(https://images.unsplash.com/photo-1587829741301-dc798b83add3?w=400&q=70&auto=format&fit=crop)"></div><div class="d">Mechanical keyboard, hot-swap switches<em>Save $40</em></div></div><div class="deal"><div class="im" style="background-image:url(https://images.unsplash.com/photo-1527814050087-3793815479db?w=400&q=70&auto=format&fit=crop)"></div><div class="d">Lightweight wireless gaming mouse<em>Save $35</em></div></div></div><h2 class="sec" style="margin-top:36px">More stories</h2><div class="cards"><a class="card" href="#"><div class="im" style="background-image:url(https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?w=600&q=70&auto=format&fit=crop)"></div><h3>The spring film slate, ranked by how excited we are</h3><p><span class="kick">Movies</span> · 5 min read</p></a><a class="card" href="#"><div class="im" style="background-image:url(https://images.unsplash.com/photo-1440404653325-ab127d49abc1?w=600&q=70&auto=format&fit=crop)"></div><h3>Nine series finales that stuck the landing</h3><p><span class="kick">TV</span> · 7 min read</p></a><a class="card" href="#"><div class="im" style="background-image:url(https://images.unsplash.com/photo-1598899134739-24c46f58b8c0?w=600&q=70&auto=format&fit=crop)"></div><h3>Inside the practical effects boom</h3><p><span class="kick">Movies</span> · 6 min read</p></a><a class="card" href="#"><div class="im" style="background-image:url(https://images.unsplash.com/photo-1618366712010-f4ae9c647dcb?w=600&q=70&auto=format&fit=crop)"></div><h3>What to look for in a wireless headset</h3><p><span class="kick">Tech</span> · 4 min read</p></a><a class="card" href="#"><div class="im" style="background-image:url(https://images.unsplash.com/photo-1612444530582-fc66183b16f7?w=600&q=70&auto=format&fit=crop)"></div><h3>How pro players set up their audio</h3><p><span class="kick">Esports</span> · 5 min read</p></a><a class="card" href="#"><div class="im" style="background-image:url(https://images.unsplash.com/photo-1514525253161-7a46d19cd819?w=600&q=70&auto=format&fit=crop)"></div><h3>The biggest fan conventions of next year</h3><p><span class="kick">Events</span> · 3 min read</p></a></div></main><aside class="rail"><div class="mrec" data-flow="mrec"><p class="adl">Advertisement</p><div class="flick" data-slot="mrec-wwe" data-brand="wwe"></div></div><div class="list"><h5>Most read</h5><div class="tr"><b>1</b><div class="im" style="background-image:url(https://images.unsplash.com/photo-1542751371-adc38448a05e?w=200&q=70&auto=format&fit=crop)"></div><span>Every confirmed release date for next year</span></div><div class="tr"><b>2</b><div class="im" style="background-image:url(https://images.unsplash.com/photo-1511512578047-dfb367046420?w=200&q=70&auto=format&fit=crop)"></div><span>The best console deals live right now</span></div><div class="tr"><b>3</b><div class="im" style="background-image:url(https://images.unsplash.com/photo-1550745165-9bc0b252726f?w=200&q=70&auto=format&fit=crop)"></div><span>25 retro games that still hold up</span></div><div class="tr"><b>4</b><div class="im" style="background-image:url(https://images.unsplash.com/photo-1485846234645-a62644f84728?w=200&q=70&auto=format&fit=crop)"></div><span>The trailers everyone is talking about</span></div></div><div class="half" data-flow="half"><p class="adl">Advertisement</p><div class="flick" data-slot="half-monster" data-brand="monster"></div></div><div class="list"><h5>Top reviews</h5><div class="tr"><b>1</b><div class="im" style="background-image:url(https://images.unsplash.com/photo-1606144042614-b2417e99c4e3?w=200&q=70&auto=format&fit=crop)"></div><span>The handheld that gets battery life right</span></div><div class="tr"><b>2</b><div class="im" style="background-image:url(https://images.unsplash.com/photo-1484704849700-f032a568e944?w=200&q=70&auto=format&fit=crop)"></div><span>A budget headset that punches up</span></div><div class="tr"><b>3</b><div class="im" style="background-image:url(https://images.unsplash.com/photo-1587829741301-dc798b83add3?w=200&q=70&auto=format&fit=crop)"></div><span>The keyboard we keep recommending</span></div></div><div class="mrec sticky" data-flow="mrec2"><p class="adl">Advertisement</p><div class="flick" data-slot="mrec2-redbull" data-brand="redbull"></div></div></aside></div></div>
+<footer class="foot">Concept by Flam for partner conversations. Not affiliated with or endorsed by IGN, Ziff Davis or the advertisers shown.<br>Advertisers: Rockstar Games (Grand Theft Auto VI), WWE 2K, Hexed, Spaceballs, The Thomas Crown Affair, Sony, Red Bull, Monster Energy, Acer. All articles, authors, scores and deals are invented. Photos via Unsplash.</footer>
 </div>
 <div class="concept">Concept by Flam</div>
 </div>
@@ -287,20 +226,24 @@ K.init=cfg=>{
 };
 window.FlicksKit=window.__demo=K;
 })();
-
 </script>
 <script>
 FlicksKit.init({root:'#frame',maxLive:3,
- brands:{"sony": {"name": "Sony", "ar": "square", "bg": "#000", "tag": "<!doctype html>\n<meta charset=utf-8>\n<meta name=ad.orientation content=portrait,landscape>\n<script>var ExitApi=window.ExitApi||{exit:function(){}};var clickTag=(function(){try{var s=(location.search||'')+'&'+((location.hash||'').replace(/^#/,''));var m=/[?&]clickTag=([^&]*)/.exec(s);return m?decodeURIComponent(m[1]):'';}catch(e){return '';}})();<\/script>\n<script>window.AD_CONFIG=window.AD_CONFIG||{};window.AD_CONFIG.dsp=\"dv360_studio\";window.AD_CONFIG.publisherInfo={\"publisher_id\":\"${PUBLISHER_ID}\",\"adsxt_publisher_id\":\"${ADSXT_PUBLISHER_ID}\",\"universal_site_id\":\"${UNIVERSAL_SITE_ID}\",\"source_url\":\"${SOURCE_URL}\",\"source_url_enc\":\"${SOURCE_URL_ENC}\",\"adsxt_ad_system_domain\":\"${ADSXT_AD_SYSTEM_DOMAIN}\"};window.AD_CONFIG.clickTracker={\"mode\":\"exit\",\"template\":\"\"};<\/script>\n<script src=https://native-ads-dev.appless.workers.dev/hji27d/ad.js><\/script>"}, "logitech": {"name": "Logitech", "ar": "square", "bg": "#fff", "tag": "<!doctype html>\n<meta charset=utf-8>\n<meta name=ad.orientation content=portrait,landscape>\n<style>html,body{margin:0;height:100%}<\/style>\n<script>var ExitApi=window.ExitApi||{exit:function(){}};var clickTag=(function(){try{var s=(location.search||\"\")+\"&\"+((location.hash||\"\").replace(/^#/,\"\"));var m=/[?&]clickTag=([^&]*)/.exec(s);return m?decodeURIComponent(m[1]):\"\";}catch(e){return \"\";}})();<\/script>\n<script src=https://native-ads-dev.appless.workers.dev/6a90bb2a3252dba34b486be9_wli48d/ad.js><\/script>"}, "gopro": {"name": "GoPro", "ar": "square", "bg": "#000", "tag": "<!doctype html>\n<meta charset=utf-8>\n<meta name=ad.orientation content=portrait,landscape>\n<style>html,body{margin:0;height:100%}<\/style>\n<script>var ExitApi=window.ExitApi||{exit:function(){}};var clickTag=(function(){try{var s=(location.search||\"\")+\"&\"+((location.hash||\"\").replace(/^#/,\"\"));var m=/[?&]clickTag=([^&]*)/.exec(s);return m?decodeURIComponent(m[1]):\"\";}catch(e){return \"\";}})();<\/script>\n<script src=https://native-ads-dev.appless.workers.dev/6a96c6969e74536944c4167f_dncsp6/ad.js><\/script>"}, "bestbuy": {"name": "Best Buy", "ar": "square", "bg": "#fff", "tag": "<!doctype html>\n<meta charset=utf-8>\n<meta name=ad.orientation content=portrait,landscape>\n<style>html,body{margin:0;height:100%}<\/style>\n<script>var ExitApi=window.ExitApi||{exit:function(){}};var clickTag=(function(){try{var s=(location.search||\"\")+\"&\"+((location.hash||\"\").replace(/^#/,\"\"));var m=/[?&]clickTag=([^&]*)/.exec(s);return m?decodeURIComponent(m[1]):\"\";}catch(e){return \"\";}})();<\/script>\n<script src=https://native-ads-dev.appless.workers.dev/6a96c6969e74536944c4167f_rakkk2/ad.js><\/script>"}, "acer": {"name": "Acer", "ar": "tall", "bg": "#000", "tag": "<!doctype html>\n<meta charset=utf-8>\n<meta name=ad.orientation content=portrait,landscape>\n<script>var ExitApi=window.ExitApi||{exit:function(){}},clickTag=\"${CLICK_URL_UNESC}\";<\/script>\n<script src=\"https://storage.googleapis.com/bucket-fi-development-apps-5b0640d5/app/abc/videos/eeeu318dko8uchkx61k7dwza.js\"><\/script>"}},
+ brands:{"gta": {"name": "Grand Theft Auto VI", "size": [960, 540], "bg": "#000", "tag": "<!doctype html>\n<meta charset=utf-8>\n<meta name=ad.orientation content=portrait,landscape>\n<style>html,body{margin:0;height:100%}</style>\n<script>var ExitApi=window.ExitApi||{exit:function(){}};var clickTag=(function(){try{var s=(location.search||\"\")+\"&\"+((location.hash||\"\").replace(/^#/,\"\"));var m=/[?&]clickTag=([^&]*)/.exec(s);return m?decodeURIComponent(m[1]):\"\";}catch(e){return \"\";}})();<\/script>\n<script src=https://flicks.flamapp.live/s/6b2a5fabe24e8d20ed5466f9/ad.js><\/script>"}, "wwe": {"name": "WWE 2K", "size": [540, 540], "bg": "#000", "tag": "<!doctype html>\n<meta charset=utf-8>\n<meta name=ad.orientation content=portrait,landscape>\n<script>var ExitApi=window.ExitApi||{exit:function(){}};var clickTag=(function(){try{var s=(location.search||'')+'&'+((location.hash||'').replace(/^#/,''));var m=/[?&]clickTag=([^&]*)/.exec(s);return m?decodeURIComponent(m[1]):'';}catch(e){return '';}})();<\/script>\n<script>window.AD_CONFIG=window.AD_CONFIG||{};window.AD_CONFIG.dsp=\"dv360_studio\";window.AD_CONFIG.publisherInfo={\"publisher_id\":\"${PUBLISHER_ID}\",\"adsxt_publisher_id\":\"${ADSXT_PUBLISHER_ID}\",\"universal_site_id\":\"${UNIVERSAL_SITE_ID}\",\"source_url\":\"${SOURCE_URL}\",\"source_url_enc\":\"${SOURCE_URL_ENC}\",\"adsxt_ad_system_domain\":\"${ADSXT_AD_SYSTEM_DOMAIN}\"};window.AD_CONFIG.clickTracker={\"mode\":\"exit\",\"template\":\"\"};<\/script>\n<script src=https://native-ads-dev.appless.workers.dev/hj1lsh/ad.js><\/script>"}, "hexed": {"name": "Hexed", "size": [540, 540], "bg": "#000", "tag": "<!doctype html>\n<meta charset=utf-8>\n<meta name=ad.orientation content=portrait,landscape>\n<script>var ExitApi=window.ExitApi||{exit:function(){}},clickTag=\"${CLICK_URL_UNESC}\";<\/script>\n<script src=https://native-ads-dev.appless.workers.dev/hexed-flicks/ad.js><\/script>"}, "spaceballs": {"name": "Spaceballs", "size": [540, 540], "bg": "#000", "tag": "<!doctype html>\n<meta charset=utf-8>\n<meta name=ad.orientation content=portrait,landscape>\n<style>html,body{margin:0;height:100%}</style>\n<script>var ExitApi=window.ExitApi||{exit:function(){}};var clickTag=(function(){try{var s=(location.search||\"\")+\"&\"+((location.hash||\"\").replace(/^#/,\"\"));var m=/[?&]clickTag=([^&]*)/.exec(s);return m?decodeURIComponent(m[1]):\"\";}catch(e){return \"\";}})();<\/script>\n<script src=https://flicks.flamapp.live/s/6b10e396be83caf173aa881e/ad.js><\/script>"}, "crown": {"name": "The Thomas Crown Affair", "size": [540, 540], "bg": "#000", "tag": "<!doctype html>\n<meta charset=utf-8>\n<meta name=ad.orientation content=portrait,landscape>\n<style>html,body{margin:0;height:100%}</style>\n<script>var ExitApi=window.ExitApi||{exit:function(){}};var clickTag=(function(){try{var s=(location.search||\"\")+\"&\"+((location.hash||\"\").replace(/^#/,\"\"));var m=/[?&]clickTag=([^&]*)/.exec(s);return m?decodeURIComponent(m[1]):\"\";}catch(e){return \"\";}})();<\/script>\n<script src=https://flicks.flamapp.live/s/6b10afaab7f7887345edba24/ad.js><\/script>"}, "sony": {"name": "Sony", "size": [540, 540], "bg": "#000", "tag": "<!doctype html>\n<meta charset=utf-8>\n<meta name=ad.orientation content=portrait,landscape>\n<script>var ExitApi=window.ExitApi||{exit:function(){}};var clickTag=(function(){try{var s=(location.search||'')+'&'+((location.hash||'').replace(/^#/,''));var m=/[?&]clickTag=([^&]*)/.exec(s);return m?decodeURIComponent(m[1]):'';}catch(e){return '';}})();<\/script>\n<script>window.AD_CONFIG=window.AD_CONFIG||{};window.AD_CONFIG.dsp=\"dv360_studio\";window.AD_CONFIG.publisherInfo={\"publisher_id\":\"${PUBLISHER_ID}\",\"adsxt_publisher_id\":\"${ADSXT_PUBLISHER_ID}\",\"universal_site_id\":\"${UNIVERSAL_SITE_ID}\",\"source_url\":\"${SOURCE_URL}\",\"source_url_enc\":\"${SOURCE_URL_ENC}\",\"adsxt_ad_system_domain\":\"${ADSXT_AD_SYSTEM_DOMAIN}\"};window.AD_CONFIG.clickTracker={\"mode\":\"exit\",\"template\":\"\"};<\/script>\n<script src=https://flicks.flamapp.live/q4bm4b/ad.js><\/script>"}, "redbull": {"name": "Red Bull", "size": [540, 540], "bg": "#000", "tag": "<!doctype html>\n<meta charset=utf-8>\n<meta name=ad.orientation content=portrait,landscape>\n<script>var ExitApi=window.ExitApi||{exit:function(){}};var clickTag=(function(){try{var s=(location.search||'')+'&'+((location.hash||'').replace(/^#/,''));var m=/[?&]clickTag=([^&]*)/.exec(s);return m?decodeURIComponent(m[1]):'';}catch(e){return '';}})();<\/script>\n<script>window.AD_CONFIG=window.AD_CONFIG||{};window.AD_CONFIG.dsp=\"dv360_studio\";window.AD_CONFIG.publisherInfo={\"publisher_id\":\"${PUBLISHER_ID}\",\"adsxt_publisher_id\":\"${ADSXT_PUBLISHER_ID}\",\"universal_site_id\":\"${UNIVERSAL_SITE_ID}\",\"source_url\":\"${SOURCE_URL}\",\"source_url_enc\":\"${SOURCE_URL_ENC}\",\"adsxt_ad_system_domain\":\"${ADSXT_AD_SYSTEM_DOMAIN}\"};window.AD_CONFIG.clickTracker={\"mode\":\"exit\",\"template\":\"\"};<\/script>\n<script src=https://flicks.flamapp.live/lp9g6v/ad.js><\/script>"}, "monster": {"name": "Monster Energy", "size": [300, 600], "bg": "#000", "tag": "<!doctype html>\n<meta charset=utf-8>\n<meta name=ad.orientation content=portrait,landscape>\n<style>html,body{margin:0;height:100%}</style>\n<script>var ExitApi=window.ExitApi||{exit:function(){}};var clickTag=(function(){try{var s=(location.search||\"\")+\"&\"+((location.hash||\"\").replace(/^#/,\"\"));var m=/[?&]clickTag=([^&]*)/.exec(s);return m?decodeURIComponent(m[1]):\"\";}catch(e){return \"\";}})();<\/script>\n<script src=https://native-ads-dev.appless.workers.dev/6a329be6856fe702ab738008_q7axk3/ad.js><\/script>"}, "acer": {"name": "Acer", "size": [360, 640], "bg": "#000", "tag": "<!doctype html>\n<meta charset=utf-8>\n<meta name=ad.orientation content=portrait,landscape>\n<script>var ExitApi=window.ExitApi||{exit:function(){}},clickTag=\"${CLICK_URL_UNESC}\";<\/script>\n<script src=\"https://storage.googleapis.com/bucket-fi-development-apps-5b0640d5/app/abc/videos/eeeu318dko8uchkx61k7dwza.js\"><\/script>"}},
  flows:[
-  {id:'bill',label:'1. Billboard (top of page)',slot:'bill-sony',go(){}},
-  {id:'mrec',label:'2. Right-rail display',slot:'mrec-logitech',go(){}},
-  {id:'inart',label:'3. In-article display',slot:'inart-gopro',go(){}},
-  {id:'deals',label:'4. Sponsored deal in IGN Deals',slot:'deal-bestbuy',go(){}},
-  {id:'half',label:'5. Half page (sticky rail)',slot:'half-acer',go(){}}
+  {id:"hero",label:"1. Hero billboard (top of homepage)",slot:"hero-gta",go(){}},
+  {id:"mrec",label:"2. Medium rectangle (right rail)",slot:"mrec-wwe",go(){}},
+  {id:"feed",label:"3. In-feed sponsored unit",slot:"feed-hexed",go(){}},
+  {id:"bill",label:"4. Mid-page billboard",slot:"bill-crown",go(){}},
+  {id:"vid",label:"5. Video hub companion (vertical)",slot:"vid-acer",go(){}},
+  {id:"inart",label:"6. In-article unit",slot:"inart-spaceballs",go(){}},
+  {id:"deal",label:"7. Sponsored card in Deals",slot:"deal-sony",go(){}},
+  {id:"half",label:"8. Half page (sticky rail)",slot:"half-monster",go(){}},
+  {id:"mrec2",label:"9. Medium rectangle (lower rail)",slot:"mrec2-redbull",go(){}}
  ],
  onCta(slot,url){if(url)window.open(url,'_blank','noopener')}
 });
+(function(){var f=new URLSearchParams(location.search).get('f');if(f){var fl=FlicksKit.flows[+f-1];if(fl)setTimeout(function(){FlicksKit.go(fl.id)},600)}})();
 </script>
 </body>
 </html>
