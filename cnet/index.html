@@ -196,6 +196,8 @@ function bridge(S,hideCta){
     if(d.flamCmd==='diff'){var b=r.querySelector('button[data-vertex-diff="'+(+d.i)+'"]');if(b)b.click();else t({type:'novariant',i:+d.i})}
     if(d.flamCmd==='cta'){var els=r.querySelectorAll('[data-vertex-trigger]:not([data-vertex-diff])');for(var i=0;i<els.length;i++){if(getComputedStyle(els[i]).display!=='none'){els[i].click();return}}t({type:'nocta'})}});
   new MutationObserver(function(){var v=document.querySelector('vertex-player');if(v)hook(v)}).observe(document.documentElement,{childList:true,subtree:true});
+  /* Older Flicks render inside a nested iframe and send no ready event, so show them once that frame has loaded. */
+  document.addEventListener('load',function(e){if(e.target&&e.target.tagName==='IFRAME'&&!document.querySelector('vertex-player'))setTimeout(function(){t({type:'ready',variants:0})},600)},true);
   window.addEventListener('error',function(e){var s=e.target;if(s&&s.tagName==='SCRIPT')t({type:'error',msg:'Could not load '+s.src})},true);
 }
 const K={version:'1.1',os:OS,stub:STUB,log:[],slots:{},flows:[],maxLive:2,readyMs:12000};
