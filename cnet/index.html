@@ -293,5 +293,5 @@ FlicksKit.init({root:'#frame',maxLive:4,
 });
 (function(){var f=new URLSearchParams(location.search).get('f');if(f){var fl=FlicksKit.flows[+f-1];if(fl)setTimeout(function(){FlicksKit.go(fl.id)},600)}})();
 </script>
-</body>
+<script>if(matchMedia("(max-width:980px)").matches){document.querySelectorAll(".deskonly[data-flow]").forEach(function(e){e.removeAttribute("data-flow")})}else{document.querySelectorAll(".mobonly [data-flow]").forEach(function(e){e.removeAttribute("data-flow")})}</script></body>
 </html>
